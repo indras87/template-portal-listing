@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<base href="/">   <!-- 404 bisa muncul di alamat mana pun, jadi berkasnya dicari dari alamat dasar ini -->
+<script>{ const b = document.querySelector("base"); if (location.protocol === "file:") b.href = "./"; else if (location.hostname.endsWith(".github.io")) b.href = "/" + location.pathname.split("/")[1] + "/"; }   // GitHub Pages: website ada di subfolder nama repo</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halaman tidak ditemukan | Plang</title>
+<meta name="description" content="Halaman yang Anda cari tidak ada.">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#FF7F32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231B2733' d='M14 18h4v14h-4z'/%3E%3Crect fill='%23FF7F32' stroke='%231B2733' stroke-width='2' x='2' y='4' width='28' height='16' rx='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/maket.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/hilang.js"></script>
+</head>
+<body>
+<a class="lewati" href="404.html#isi">Langsung ke isi</a>
+<p class="pita-contoh" data-contoh>Contoh template. Semua iklan, harga, dan letaknya tidak nyata.</p>
+<!-- kepala -->
+<header class="kepala"><div class="wadah">
+  <a class="logo" href="index.html">Plang</a>
+  <button type="button" class="tombol" id="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="cari.html?t=jual">Beli</a>
+    <a href="cari.html?t=sewa">Sewa</a>
+    <a href="index.html#wilayah">Wilayah</a>
+    <a href="cari.html?simpan=1">Simpanan<span data-jumlah-simpan></span></a>
+    <a class="tombol" href="index.html#pasang">Pasang iklan</a>
+  </nav>
+</div></header>
+<!-- /kepala -->
+
+<main id="isi">
+<section class="hilang" aria-labelledby="judul-hilang"><div class="wadah">
+  <div><h1 id="judul-hilang">Halaman ini sudah turun</h1><p>Alamatnya salah tulis, atau iklannya lewat 30 hari tanpa dicek ulang.</p>
+    <form class="cari-hilang" action="cari.html" role="search"><label class="isian"><span>Cari wilayah atau tipe</span><input type="search" name="q" placeholder="Contoh: rumah Antapani"></label><button class="tombol utama">Cari properti</button></form>
+    <p><a href="index.html">Kembali ke beranda</a></p></div>
+  <div class="tiang" id="tiang-hilang" aria-hidden="true"><i></i><i></i><p class="papan-besar" id="papan-hilang"><b>404</b><span>Tidak ada di sini</span></p><canvas id="maket-hilang"></canvas></div>
+</div></section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki"><div class="wadah">
+  <div><a class="logo" href="index.html">Plang</a><p>Iklan properti di Bandung yang dicek ulang oleh pemiliknya. Lewat 30 hari tanpa dicek, iklannya turun.</p><p>© <span data-tahun>2026</span> Plang. Peta dari OpenFreeMap dan OpenStreetMap.</p></div>
+  <ul><li><a href="cari.html?t=jual">Properti dijual</a></li><li><a href="cari.html?t=sewa">Properti disewa</a></li><li><a href="bandingkan.html">Bandingkan iklan</a></li><li><a href="agen.html">Agen</a></li><li><a href="index.html#pasang">Pasang iklan</a></li></ul>
+  <ul><li><a href="panduan.html">Panduan</a></li><li><a href="index.html#jujur">Cara iklan dicek</a></li><li><a href="cari.html?simpan=1">Simpanan</a></li><li><a href="privasi.html">Kebijakan privasi</a></li></ul>
+</div></footer>
+<!-- /kaki -->
+</body>
+</html>

@@ -1,0 +1,21 @@
+Foto dari Unsplash, Unsplash License (gratis, termasuk komersial). Hanya ilustrasi, bukan properti yang diiklankan. Ganti dengan foto asli dari pemilik.
+
+hero.webp  https://images.unsplash.com/photo-1796152479417-001ed5a195b4
+kirana.webp  https://images.unsplash.com/photo-1790213680570-79cb3f02d4d2
+nirmala.webp  https://images.unsplash.com/photo-1777115470242-9b21d2c67729
+pradana.webp  https://images.unsplash.com/photo-1760067537275-29871b27a653
+kawasan.webp  https://images.unsplash.com/photo-1578854959361-613d935dc1c4
+ruang-keluarga.webp  https://images.unsplash.com/photo-1721989516956-a9b06801038f
+dapur.webp  https://images.unsplash.com/photo-1502005097973-6a7082348e28
+kamar.webp  https://images.unsplash.com/photo-1613553474179-e1eda3ea5734
+jalur.webp  https://images.unsplash.com/photo-1615141035304-074145b2dde4
+survei-rumah.webp  https://images.unsplash.com/photo-1796152481054-268a62811dfd (potongan tegak)
+
+langkah-lihat.webp  https://images.unsplash.com/photo-1586638826140-df1f2c38a17f
+langkah-surat.webp  https://images.unsplash.com/photo-1775163024488-e88e4a71179f
+langkah-janji.webp  https://images.unsplash.com/photo-1562564055-71e051d33c19
+langkah-akta.webp  https://images.unsplash.com/photo-1521791055366-0d553872125f
+langkah-kunci.webp  https://images.unsplash.com/photo-1741156386380-0236c72eb6f9
+langkah-pindah.webp  https://images.unsplash.com/photo-1581573950452-5a438c5f390f
+
+hero dipakai di iklan karangan di panduan.html. jalur dan kawasan belum dipakai.

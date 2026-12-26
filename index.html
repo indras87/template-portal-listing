@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plang, iklan properti Bandung yang dicek ulang pemiliknya</title>
+<meta name="description" content="Cari rumah, apartemen, ruko, kos, dan tanah di Bandung. Iklan yang tidak dicek ulang selama 30 hari turun dari daftar.">
+<meta property="og:title" content="Plang, iklan properti Bandung">
+<meta property="og:description" content="Iklan yang tidak dicek ulang selama 30 hari turun dari daftar.">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#FF7F32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231B2733' d='M14 18h4v14h-4z'/%3E%3Crect fill='%23FF7F32' stroke='%231B2733' stroke-width='2' x='2' y='4' width='28' height='16' rx='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<!-- Scroll storytelling: GSAP ScrollTrigger dan Lenis. Bila gagal dimuat, ceritanya tampil sebagai daftar. -->
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/maket.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/peta.js"></script>
+<script defer src="js/beranda.js"></script>
+<script defer src="js/cerita.js"></script>
+<script>matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.add("cerita-hidup");   // tinggi cerita sudah benar sejak awal, jadi tautan #wilayah tidak meleset</script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+<p class="pita-contoh" data-contoh>Contoh template. Semua iklan, harga, dan letaknya tidak nyata.</p>
+<!-- kepala -->
+<header class="kepala"><div class="wadah">
+  <a class="logo" href="index.html">Plang</a>
+  <button type="button" class="tombol" id="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="cari.html?t=jual">Beli</a>
+    <a href="cari.html?t=sewa">Sewa</a>
+    <a href="index.html#wilayah">Wilayah</a>
+    <a href="cari.html?simpan=1">Simpanan<span data-jumlah-simpan></span></a>
+    <a class="tombol" href="index.html#pasang">Pasang iklan</a>
+  </nav>
+</div></header>
+<!-- /kepala -->
+
+<main id="isi">
+<section class="hero" aria-labelledby="judul-hero">
+  <div class="wadah">
+    <div class="hero-teks">
+      <h1 id="judul-hero">Cari properti yang iklannya masih benar</h1>
+      <p>Pemilik mengecek ulang iklannya di sini. Lewat 30 hari tanpa dicek, iklannya turun sendiri.</p>
+    </div>
+    <form class="cari-cepat" action="cari.html" role="search" aria-label="Cari properti">
+      <fieldset class="isian"><legend>Saya mau</legend><div class="pilih"><label><input class="t-jual" type="radio" name="t" value="jual" checked><span>Beli</span></label><label><input class="t-sewa" type="radio" name="t" value="sewa"><span>Sewa</span></label></div></fieldset>
+      <label class="isian"><span>Wilayah</span><input type="search" name="q" list="pilihan-wilayah" placeholder="Contoh: Antapani" autocomplete="off"></label><datalist id="pilihan-wilayah"></datalist>
+      <label class="isian"><span>Tipe</span><select name="tipe" id="cepat-tipe"><option value="">Semua tipe</option></select></label>
+      <label class="isian"><span>Harga sampai</span><select name="maks" id="cepat-harga"><option value="">Bebas</option></select></label>
+      <button class="tombol utama">Cari properti</button>
+    </form>
+  </div>
+  <div class="gantungan" id="gantungan"><svg class="kawat" aria-hidden="true"><path/></svg></div>
+</section>
+
+<section class="cerita" id="jujur" aria-labelledby="judul-cerita"><div class="cerita-layar"><div class="wadah">
+  <div class="cerita-teks"><h2 id="judul-cerita">Perjalanan satu iklan</h2>
+    <ol id="babak">
+      <li><h3>Semua berawal dari ukuran tanah</h3><p>Pemilik mengisi lebar, panjang, dan jumlah lantainya. Belum perlu foto.</p></li>
+      <li><h3>Rumahnya berdiri dari angka itu</h3><p>Maketnya dirakit dari data iklan, jadi bentuknya sesuai dengan yang tertulis.</p></li>
+      <li><h3>Plangnya dipasang</h3><p>Iklannya tampil di daftar dan di peta, dengan harga dan perkiraan letaknya.</p></li>
+      <li><h3>Hari berganti, catnya memudar</h3><p>Makin pudar, makin lama tidak dicek. Tanyakan dulu sebelum datang melihat.</p></li>
+      <li><h3>Hari ke-30, papannya hampir jatuh</h3><p>Kalau tidak dicek juga, iklannya turun dari daftar dan dari peta.</p></li>
+      <li><h3>Pemilik mengecek ulang, catnya baru</h3><p>Harganya masih sama dan rumahnya masih ada, jadi hitungan harinya mulai lagi.</p></li>
+    </ol>
+    <nav aria-label="Babak cerita"><ol class="babak-nav" id="babak-nav"><li><button type="button">Tanah</button></li><li><button type="button">Rumah</button></li><li><button type="button">Plang</button></li><li><button type="button">Pudar</button></li><li><button type="button">Hari 30</button></li><li><button type="button">Dicek</button></li></ol><a class="lewati-cerita" href="#besar-rumah">Lewati cerita</a></nav></div>
+  <div class="adegan" id="adegan" aria-hidden="true"><canvas id="maket-cerita"></canvas><i class="tiang-cerita"></i><i class="lengan-cerita"></i>
+    <div class="gantung-papan" id="gantung-papan"><p class="papan-cerita" id="papan"><b>Dijual</b><span data-harga-cerita></span></p><p class="papan-cerita segar" id="papan-baru"><b>Dijual</b><span data-harga-cerita></span></p></div>
+    <span class="ukur x"><b></b></span><span class="ukur y"><b></b></span><p class="hari-cerita" id="hari-cerita">Hari ini</p></div>
+</div></div></section>
+
+<section class="layar uang" id="besar-rumah" aria-labelledby="judul-uang"><div class="wadah">
+  <div class="uang-atas">
+    <div><h2 id="judul-uang">Dengan uang yang sama, dapat rumah sebesar apa?</h2><p>Geser anggarannya. Luas bangunan dihitung dari median harga per m² rumah dijual di tiap wilayah.</p></div>
+    <div class="isian"><output id="uang-kini" aria-live="off" for="uang">Rp 1,2 M</output><input type="range" id="uang" min="500" max="3000" step="50" value="1200" aria-label="Anggaran"></div>
+  </div>
+  <div class="deret" id="deret"></div>
+</div></section>
+
+<section class="layar" id="wilayah" aria-labelledby="judul-wilayah"><div class="wadah wil">
+  <div><h2 id="judul-wilayah">Mulai dari wilayahnya</h2><ul id="daftar-wilayah"></ul></div>
+  <div class="peta-bingkai"><div id="peta-wilayah"></div><div class="peta-info" id="info-wilayah" aria-live="polite"></div></div>
+</div></section>
+
+<section class="layar baru" aria-labelledby="judul-baru"><div class="wadah">
+  <div class="baris-judul"><h2 id="judul-baru">Baru dicek pemiliknya</h2>
+    <form class="pilih" id="pilih-baru" aria-label="Dijual atau disewa"><label><input class="t-jual" type="radio" name="b" value="jual" checked><span>Dijual</span></label><label><input class="t-sewa" type="radio" name="b" value="sewa"><span>Disewa</span></label></form></div>
+  <div class="bento" id="bento"></div>
+</div></section>
+
+<section class="layar pasang" id="pasang" aria-labelledby="judul-pasang"><div class="wadah">
+  <div><h2 id="judul-pasang">Pasang iklan, maketnya langsung jadi</h2>
+    <form id="form-pasang">
+      <fieldset class="isian dua"><legend>Iklan untuk</legend><div class="pilih"><label><input class="t-jual" type="radio" name="t" value="jual" checked><span>Dijual</span></label><label><input class="t-sewa" type="radio" name="t" value="sewa"><span>Disewa</span></label></div></fieldset>
+      <label class="isian dua"><span>Tipe</span><select name="tipe"></select></label>
+      <label class="isian tiga"><span>Lebar tanah (m)</span><input name="lebar" type="number" inputmode="decimal" min="4" max="40" step="0.5" value="9" required></label>
+      <label class="isian tiga"><span>Panjang tanah (m)</span><input name="panjang" type="number" inputmode="decimal" min="8" max="50" step="0.5" value="15" required></label>
+      <label class="isian tiga"><span>Lantai</span><input name="lantai" type="number" inputmode="numeric" min="1" max="4" value="2" required></label>
+      <label class="isian tiga"><span>Atap</span><select name="atap"><option value="pelana">Pelana</option><option value="limas">Limas</option><option value="miring">Miring</option><option value="datar">Datar</option></select></label>
+      <label class="isian tiga"><span>Wilayah</span><select name="w"></select></label>
+      <label class="isian tiga"><span id="label-harga-pasang">Harga (juta Rp)</span><input name="harga" type="number" inputmode="decimal" min="0.5" max="100000" step="0.1" value="1350" required></label>
+      <fieldset class="isian"><legend>Warna cat</legend><div class="pilih cat-pilih" id="cat-pilih"></div></fieldset>
+      <button class="tombol utama">Kirim lewat WhatsApp</button>
+    </form></div>
+  <div class="pratinjau"><p class="plang" id="plang-pasang"></p><canvas id="maket-pasang"></canvas><p id="teks-pasang"></p></div>
+</div></section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki"><div class="wadah">
+  <div><a class="logo" href="index.html">Plang</a><p>Iklan properti di Bandung yang dicek ulang oleh pemiliknya. Lewat 30 hari tanpa dicek, iklannya turun.</p><p>© <span data-tahun>2026</span> Plang. Peta dari OpenFreeMap dan OpenStreetMap.</p></div>
+  <ul><li><a href="cari.html?t=jual">Properti dijual</a></li><li><a href="cari.html?t=sewa">Properti disewa</a></li><li><a href="bandingkan.html">Bandingkan iklan</a></li><li><a href="agen.html">Agen</a></li><li><a href="index.html#pasang">Pasang iklan</a></li></ul>
+  <ul><li><a href="panduan.html">Panduan</a></li><li><a href="index.html#jujur">Cara iklan dicek</a></li><li><a href="cari.html?simpan=1">Simpanan</a></li><li><a href="privasi.html">Kebijakan privasi</a></li></ul>
+</div></footer>
+<!-- /kaki -->
+</body>
+</html>

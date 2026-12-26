@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bandingkan iklan properti | Plang</title>
+<meta name="description" content="Bandingkan sampai tiga iklan dengan skala yang sama: ukuran, harga per meter persegi, surat, dan umur cek.">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#FF7F32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231B2733' d='M14 18h4v14h-4z'/%3E%3Crect fill='%23FF7F32' stroke='%231B2733' stroke-width='2' x='2' y='4' width='28' height='16' rx='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/data-agen.js"></script>
+<script defer src="js/maket.js"></script>
+<script defer src="js/barisan.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/bandingkan.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+<p class="pita-contoh" data-contoh>Contoh template. Semua iklan, harga, dan letaknya tidak nyata.</p>
+<!-- kepala -->
+<header class="kepala"><div class="wadah">
+  <a class="logo" href="index.html">Plang</a>
+  <button type="button" class="tombol" id="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="cari.html?t=jual">Beli</a>
+    <a href="cari.html?t=sewa">Sewa</a>
+    <a href="index.html#wilayah">Wilayah</a>
+    <a href="cari.html?simpan=1">Simpanan<span data-jumlah-simpan></span></a>
+    <a class="tombol" href="index.html#pasang">Pasang iklan</a>
+  </nav>
+</div></header>
+<!-- /kepala -->
+
+<main id="isi">
+<section class="banding" aria-labelledby="judul-banding"><div class="wadah">
+  <div class="banding-atas"><div><h1 id="judul-banding">Bandingkan berdampingan</h1><p id="keterangan"></p></div>
+    <div class="banding-kendali"><label class="isian"><span>Putar semuanya</span><input type="range" id="putar" min="-180" max="180" value="0"></label><label class="centang"><input type="checkbox" id="skala" checked>Skala sama</label></div></div>
+  <ul class="jalan" id="deret-banding"></ul>
+  <noscript><p>Halaman ini memerlukan JavaScript. Aktifkan JavaScript di browser, lalu muat ulang.</p></noscript>
+</div></section>
+<section class="bagian terang" aria-label="Rincian perbandingan"><div class="wadah">
+  <ul class="ringkas-banding" id="ringkas-banding" aria-live="polite"></ul>
+  <div class="tabel-atas"><label class="centang"><input type="checkbox" id="beda">Tampilkan yang berbeda saja</label><button type="button" class="tombol" id="salin">Salin tautan</button></div>
+  <div class="tabel-banding" id="tabel-banding"></div>
+</div></section>
+<dialog id="pilih-iklan" aria-labelledby="judul-pilih"><div class="dialog-atas"><h2 id="judul-pilih">Pilih iklan</h2><button type="button" class="tombol" id="tutup-pilihan">Tutup</button></div>
+  <label class="isian"><span>Cari wilayah atau kata</span><input type="search" id="cari-pilihan" autocomplete="off"></label><p class="catatan" id="ket-pilihan"></p><ul id="daftar-pilihan"></ul></dialog>
+</main>
+
+<!-- kaki -->
+<footer class="kaki"><div class="wadah">
+  <div><a class="logo" href="index.html">Plang</a><p>Iklan properti di Bandung yang dicek ulang oleh pemiliknya. Lewat 30 hari tanpa dicek, iklannya turun.</p><p>© <span data-tahun>2026</span> Plang. Peta dari OpenFreeMap dan OpenStreetMap.</p></div>
+  <ul><li><a href="cari.html?t=jual">Properti dijual</a></li><li><a href="cari.html?t=sewa">Properti disewa</a></li><li><a href="bandingkan.html">Bandingkan iklan</a></li><li><a href="agen.html">Agen</a></li><li><a href="index.html#pasang">Pasang iklan</a></li></ul>
+  <ul><li><a href="panduan.html">Panduan</a></li><li><a href="index.html#jujur">Cara iklan dicek</a></li><li><a href="cari.html?simpan=1">Simpanan</a></li><li><a href="privasi.html">Kebijakan privasi</a></li></ul>
+</div></footer>
+<!-- /kaki -->
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan membeli dan menyewa properti | Plang</title>
+<meta name="description" content="Cara mengenali iklan palsu, arti surat tanah, biaya di luar harga, dan urutan membeli atau menyewa.">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#FF7F32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231B2733' d='M14 18h4v14h-4z'/%3E%3Crect fill='%23FF7F32' stroke='%231B2733' stroke-width='2' x='2' y='4' width='28' height='16' rx='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+<script defer src="js/data.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/panduan.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+<p class="pita-contoh" data-contoh>Contoh template. Semua iklan, harga, dan letaknya tidak nyata.</p>
+<!-- kepala -->
+<header class="kepala"><div class="wadah">
+  <a class="logo" href="index.html">Plang</a>
+  <button type="button" class="tombol" id="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="cari.html?t=jual">Beli</a>
+    <a href="cari.html?t=sewa">Sewa</a>
+    <a href="index.html#wilayah">Wilayah</a>
+    <a href="cari.html?simpan=1">Simpanan<span data-jumlah-simpan></span></a>
+    <a class="tombol" href="index.html#pasang">Pasang iklan</a>
+  </nav>
+</div></header>
+<!-- /kepala -->
+
+<main id="isi">
+<section class="rambu" aria-labelledby="judul-panduan"><div class="wadah">
+  <div><h1 id="judul-panduan">Baca ini sebelum mengirim uang</h1><p>Empat hal yang sering terlewat saat membeli atau menyewa properti di Bandung.</p></div>
+  <nav class="tiang-rambu" aria-label="Isi panduan"><a href="#palsu"><span>Mengenali iklan palsu</span></a><a href="#surat"><span>Arti surat tanah</span></a><a href="#biaya"><span>Biaya di luar harga</span></a><a href="#urutan"><span>Urutan sampai pindah</span></a></nav>
+</div></section>
+
+<section class="layar terang" id="palsu" aria-labelledby="judul-palsu"><div class="wadah palsu">
+  <div class="iklan-janggal" id="iklan-janggal">
+    <div class="janggal-iklan"><button type="button" class="janggal-foto" data-k="foto" aria-pressed="false" aria-label="Foto rumah di iklan"><img src="foto/hero.webp" alt="" width="1600" height="1000" loading="lazy"></button>
+      <div class="janggal-isi"><button type="button" data-k="harga" aria-pressed="false"><span class="plang">Rp 350 jt</span></button><p class="janggal-judul">Vila dua lantai siap huni, Lembang</p><button type="button" data-k="luas" aria-pressed="false">Tanah 300 m²</button><button type="button" data-k="nego" aria-pressed="false">Harga bisa nego</button><button type="button" data-k="desak" aria-pressed="false">Hari ini saja, sudah 5 orang antre</button></div></div>
+    <div class="janggal-pesan"><button type="button" data-k="kunci" aria-pressed="false">Saya sedang di luar kota, jadi tidak bisa ketemu. Kuncinya nanti dikirim kurir.</button><button type="button" data-k="dp" aria-pressed="false">Kirim DP Rp 5 juta dulu ya, supaya tidak diambil orang.</button><button type="button" data-k="rekening" aria-pressed="false">Transfer ke rekening admin saya, namanya memang beda.</button></div>
+  </div>
+  <div><h2 id="judul-palsu">Cari enam yang janggal di iklan ini</h2><p>Tekan bagian mana pun di iklan dan pesannya. Iklan ini karangan.</p>
+    <div class="temuan-atas"><p class="hitung-temuan" id="hitung-temuan" aria-live="polite"></p><button type="button" class="teks-tombol" id="buka-semua">Tunjukkan semua</button></div><ul class="temuan" id="temuan"></ul><p class="catatan" id="ket-wajar" aria-live="polite"></p></div>
+</div></section>
+
+<section class="layar" id="surat" aria-labelledby="judul-surat"><div class="wadah surat">
+  <div><h2 id="judul-surat">Suratnya apa?</h2><p>Dari yang paling siap dibeli sampai yang paling banyak urusannya. Pilih yang tertulis di iklan.</p><div class="pilih" id="pilih-surat" role="radiogroup" aria-labelledby="judul-surat"></div>
+    <p class="sumber">Aplikasi Sentuh Tanahku cukup untuk saringan awal. Kepastiannya dari buku tanah di Kantor Pertanahan. Tentang girik: <a href="https://www.kompas.com/tren/read/2026/01/14/211500065/girik-tidak-berlaku-mulai-2026-bagaimana-nasib-tanah-warga-yang-belum?page=all" target="_blank" rel="noopener">Kompas</a>.</p></div>
+  <div class="tumpuk" id="tumpuk" aria-live="polite"></div>
+</div></section>
+
+<section class="layar terang" id="biaya" aria-labelledby="judul-biaya"><div class="wadah">
+  <div class="uang-atas"><div><h2 id="judul-biaya">Harga rumah bukan satu-satunya biaya</h2><p>Perkiraan untuk rumah bekas di Kota Bandung. Kabupaten dan Cimahi bisa berbeda.</p></div>
+    <div class="isian"><output id="harga-biaya-kini" for="harga-biaya"></output><input type="range" id="harga-biaya" min="200" max="5000" step="50" value="1250" aria-label="Harga rumah"></div></div>
+  <label class="centang"><input type="checkbox" id="pertama" checked>Pembelian pertama saya di Kota Bandung</label>
+  <div class="dua-papan"><div class="papan-biaya" id="biaya-pembeli"><h3>Pembeli menyiapkan</h3><p class="besar"></p><div class="batang-biaya" aria-hidden="true"></div><dl></dl></div><div class="papan-biaya" id="biaya-penjual"><h3>Penjual menyiapkan</h3><p class="besar"></p><div class="batang-biaya" aria-hidden="true"></div><dl></dl></div></div>
+  <p class="sumber">Belum termasuk biaya bank bila memakai KPR. Pembagian honor PPAT bisa disepakati. Sumber: <a href="https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-daerah/perda-kota-bandung-1-tahun-2024" target="_blank" rel="noopener">Perda Kota Bandung 1/2024</a>, <a href="https://perpajakan.ddtc.co.id/sumber-hukum/peraturan-pusat/peraturan-pemerintah-34-tahun-2016" target="_blank" rel="noopener">PP 34/2016</a>, dan <a href="https://www.kompas.com/properti/read/2022/06/08/183809121/catat-segini-biaya-pembuatan-sertifikat-tanah-di-ppat" target="_blank" rel="noopener">batas honor PPAT</a>. Pastikan lagi ke PPAT.</p>
+</div></section>
+
+<section class="layar" id="urutan" aria-labelledby="judul-urutan"><div class="wadah urutan">
+  <div class="foto-langkah" id="foto-langkah"></div>
+  <div><h2 id="judul-urutan">Urutannya, sampai pegang kunci</h2><form class="pilih" id="jenis-langkah" aria-label="Membeli atau menyewa"><label><input class="t-jual" type="radio" name="j" value="beli" checked><span>Membeli</span></label><label><input class="t-sewa" type="radio" name="j" value="sewa"><span>Menyewa</span></label></form><ol class="langkah" id="langkah"></ol></div>
+</div></section>
+</main>
+
+<!-- kaki -->
+<footer class="kaki"><div class="wadah">
+  <div><a class="logo" href="index.html">Plang</a><p>Iklan properti di Bandung yang dicek ulang oleh pemiliknya. Lewat 30 hari tanpa dicek, iklannya turun.</p><p>© <span data-tahun>2026</span> Plang. Peta dari OpenFreeMap dan OpenStreetMap.</p></div>
+  <ul><li><a href="cari.html?t=jual">Properti dijual</a></li><li><a href="cari.html?t=sewa">Properti disewa</a></li><li><a href="bandingkan.html">Bandingkan iklan</a></li><li><a href="agen.html">Agen</a></li><li><a href="index.html#pasang">Pasang iklan</a></li></ul>
+  <ul><li><a href="panduan.html">Panduan</a></li><li><a href="index.html#jujur">Cara iklan dicek</a></li><li><a href="cari.html?simpan=1">Simpanan</a></li><li><a href="privasi.html">Kebijakan privasi</a></li></ul>
+</div></footer>
+<!-- /kaki -->
+</body>
+</html>

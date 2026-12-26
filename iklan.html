@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iklan properti | Plang</title>
+<meta name="description" content="Maket, harga per m² dibanding sekitarnya, biaya, surat, dan perkiraan lokasi.">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#FF7F32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231B2733' d='M14 18h4v14h-4z'/%3E%3Crect fill='%23FF7F32' stroke='%231B2733' stroke-width='2' x='2' y='4' width='28' height='16' rx='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/data-agen.js"></script>
+<script defer src="js/maket.js"></script>
+<script defer src="js/umum.js"></script>
+<script defer src="js/peta.js"></script>
+<script defer src="js/iklan.js"></script>
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+<p class="pita-contoh" data-contoh>Contoh template. Semua iklan, harga, dan letaknya tidak nyata.</p>
+<!-- kepala -->
+<header class="kepala"><div class="wadah">
+  <a class="logo" href="index.html">Plang</a>
+  <button type="button" class="tombol" id="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="cari.html?t=jual">Beli</a>
+    <a href="cari.html?t=sewa">Sewa</a>
+    <a href="index.html#wilayah">Wilayah</a>
+    <a href="cari.html?simpan=1">Simpanan<span data-jumlah-simpan></span></a>
+    <a class="tombol" href="index.html#pasang">Pasang iklan</a>
+  </nav>
+</div></header>
+<!-- /kepala -->
+
+<main id="isi">
+  <!-- Diisi js/iklan.js dari alamat ?id= -->
+  <div class="wadah" id="tidak-ada" hidden><section class="bagian"><h1>Iklan ini tidak ada</h1><p>Mungkin sudah turun, atau alamatnya salah tulis.</p><p><a class="tombol utama" href="cari.html">Cari properti lain</a></p></section></div>
+  <noscript><div class="wadah bagian"><p>Halaman iklan memerlukan JavaScript. Aktifkan JavaScript di browser, lalu muat ulang.</p></div></noscript>
+  <article id="iklan" hidden>
+    <div class="wadah">
+      <a class="kembali" id="kembali" href="cari.html"></a>
+      <div class="iklan-atas">
+        <div class="panggung" id="panggung"><canvas id="maket" tabindex="0"></canvas><figure id="foto"></figure>
+          <div class="kendali"><label class="waktu" id="waktu"><span>Siang</span><input type="range" id="malam" min="0" max="100" value="0" aria-label="Siang ke malam"><span>Malam</span></label><div class="pilih" id="tampilan"></div></div></div>
+        <div class="ringkas" id="ringkas"></div>
+      </div>
+    </div>
+    <section class="bagian terang" aria-labelledby="j-wajar"><div class="wadah"><h2 id="j-wajar"></h2><p id="t-wajar"></p><div class="titik" id="titik"></div></div></section>
+    <section class="bagian" aria-labelledby="j-rinci"><div class="wadah"><h2 id="j-rinci">Rincian</h2><div class="rinci" id="rinci"></div></div></section>
+    <section class="bagian terang" aria-labelledby="j-hitung"><div class="wadah hitung"><div><h2 id="j-hitung"></h2><p id="t-hitung"></p><form id="hitung"></form></div><div class="nota" id="nota" aria-live="polite"></div></div></section>
+    <section class="bagian" aria-labelledby="j-lokasi"><div class="wadah lokasi"><div class="peta-bingkai"><div id="peta-iklan"></div></div><div><h2 id="j-lokasi">Tanyakan sebelum membayar</h2><p>Lingkaran di peta adalah perkiraan letaknya. Alamat persis diberikan pemilik saat Anda menghubunginya.</p><div class="tanya" id="tanya"></div></div></div></section>
+    <section class="bagian terang" aria-labelledby="j-serupa"><div class="wadah"><h2 id="j-serupa">Yang mirip</h2><div class="serupa" id="serupa"></div></div></section>
+    <div class="bilah-bawah" id="bilah"></div>
+  </article>
+</main>
+
+<!-- kaki -->
+<footer class="kaki"><div class="wadah">
+  <div><a class="logo" href="index.html">Plang</a><p>Iklan properti di Bandung yang dicek ulang oleh pemiliknya. Lewat 30 hari tanpa dicek, iklannya turun.</p><p>© <span data-tahun>2026</span> Plang. Peta dari OpenFreeMap dan OpenStreetMap.</p></div>
+  <ul><li><a href="cari.html?t=jual">Properti dijual</a></li><li><a href="cari.html?t=sewa">Properti disewa</a></li><li><a href="bandingkan.html">Bandingkan iklan</a></li><li><a href="agen.html">Agen</a></li><li><a href="index.html#pasang">Pasang iklan</a></li></ul>
+  <ul><li><a href="panduan.html">Panduan</a></li><li><a href="index.html#jujur">Cara iklan dicek</a></li><li><a href="cari.html?simpan=1">Simpanan</a></li><li><a href="privasi.html">Kebijakan privasi</a></li></ul>
+</div></footer>
+<!-- /kaki -->
+</body>
+</html>
