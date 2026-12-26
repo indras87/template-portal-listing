@@ -6,6 +6,35 @@ Contoh jadi: https://indras87.github.io/template-portal-listing/
 
 **Semua iklan, harga, dan letak di sini contoh.** Nama "Plang" juga contoh.
 
+![Beranda dengan papan dijual dan disewa bergantung di kawat, dan kotak pencarian](tangkapan/beranda.webp)
+
+**Scroll storytelling di beranda: perjalanan satu iklan**
+
+| Rumah dirakit dari data | Catnya memudar | Dicek ulang |
+|---|---|---|
+| ![Rumah setengah jadi, bagian atasnya masih melayang](tangkapan/cerita-1.webp) | ![Malam hari ke-20, cat papannya mulai aus](tangkapan/cerita-2.webp) | ![Papan harga sedang dicat ulang](tangkapan/cerita-3.webp) |
+
+| Cari di daftar dan peta | Halaman iklan |
+|---|---|
+| ![Daftar iklan di kiri, peta dengan papan harga di kanan](tangkapan/cari.webp) | ![Maket 3D rumah, harga, dan tombol tanya](tangkapan/iklan.webp) |
+
+| Bandingkan dengan skala sama | Agen dan semua iklannya |
+|---|---|
+| ![Tiga maket rumah berdampingan](tangkapan/bandingkan.webp) | ![Lima maket iklan milik satu agen berderet](tangkapan/agen.webp) |
+
+| Panduan: mengenali iklan palsu |
+|---|
+| ![Permainan mencari enam kejanggalan di iklan karangan](tangkapan/panduan.webp) |
+
+<p>
+  <img src="tangkapan/hp-beranda.webp" width="24%" alt="Beranda di HP">
+  <img src="tangkapan/hp-cerita.webp" width="24%" alt="Scroll storytelling di HP">
+  <img src="tangkapan/hp-cari.webp" width="24%" alt="Pencarian di HP">
+  <img src="tangkapan/hp-iklan.webp" width="24%" alt="Halaman iklan kos di HP">
+</p>
+
+## Halaman
+
 | Halaman | Isi |
 |---|---|
 | `index.html` | Pencarian, cerita perjalanan satu iklan, luas rumah per anggaran, peta wilayah, iklan terbaru, pasang iklan |
